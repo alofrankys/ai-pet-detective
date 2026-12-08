@@ -1,9 +1,11 @@
 # AI Pet Detective
 
-Local-first activity analytics for two dogs. A video/camera stream is reduced to
-dog detections, stable tracks, temporal events and a compact one-hour report.
-QVAC is used only for periodic semantic interpretation of meaningful frames;
-the high-frequency measurements remain deterministic and local.
+This branch contains a reproducible, local benchmark of VisionPsy2 490M and
+850M for counting dogs and describing their layout in single images.
+
+The repository also contains an experimental video and camera pipeline for dog
+detection, tracking and activity reporting. This benchmark does not validate
+persistent identity, video tracking or activity recognition.
 
 ## Single-frame VisionPsy2 benchmark
 
