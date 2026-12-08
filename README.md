@@ -69,38 +69,45 @@ The [benchmark details](docs/SINGLE_FRAME_DEMO_REPORT.md) include frame
 provenance and licenses, timestamps, expected and actual answers, the JSON
 schema and the archived benchmark outputs.
 
-### Held-out benchmark (48 photographs)
+### Held-out benchmark: 100 photographs
 
-The [held-out report](docs/SINGLE_FRAME_HOLDOUT_REPORT.md) compares both models
-on 48 new public photographs. Each group has 12 images showing zero dogs,
-one dog, two separated dogs or two overlapping dogs. The development JPEGs and the
-five selected examples are separate. The [manifest](benchmarks/single-frame/holdout/manifest.json)
-records source links, licenses, checksums and the manually annotated answers.
+Both VisionPsy2 models ran locally on the Mac CPU: 100 photographs, 200
+inferences. The same prompt, schema and runtime were used for the initial
+48 images and the 52 additional images. Development and demo images are not
+included in these totals.
 
-| Model | Count correct | Count and layout correct | False positives on negatives | Median latency |
+| Model | Count correct | Count and layout correct | False positives on no-dog photos | Median latency |
 | --- | ---: | ---: | ---: | ---: |
-| VisionPsy2 490M | 43/48 | 2/47 | 4/12 | 691 ms |
-| VisionPsy2 850M | 45/48 | 36/47 | 2/12 | 1,051.5 ms |
+| VisionPsy2 490M | 87/100 | 4/96 | 12/25 | 698.5 ms |
+| VisionPsy2 850M | 92/100 | 71/96 | 5/25 | 1,053 ms |
 
-One image has no unambiguous layout annotation. VisionPsy2 850M got 12/12
-separated pairs and 7/12 overlapping pairs correct on both fields. Both models
-counted correctly in 35/36 photos that contained dogs; the count-only gain on
-this set came from two fewer false positives on the 12 no-dog controls.
+The 850M's clearest gain was layout. On photographs that contained dogs,
+the 490M counted correctly on 74/75 and the 850M on 72/75. Both models
+counted two dogs in all 13 new overlap photos, but the 850M identified the
+overlap in only 4/13. Four ambiguous layout annotations are scored only
+for count. These results apply to this curated still-image benchmark,
+not to video or tracking.
 
-Use the same Node.js, FFmpeg and CPU model servers described above. From the
-project root, run the two models sequentially for comparable latency.
+See the [full report](docs/SINGLE_FRAME_HOLDOUT_REPORT.md) for per-cohort
+scores, error examples and reproduction steps. The manifests list each
+photo's source, license, checksums and annotation:
+[first 48](benchmarks/single-frame/holdout/manifest.json) and
+[additional 52](benchmarks/single-frame/holdout/wave2/manifest.json).
+
+#### Reproduce the first cohort
+
+Use the CPU model servers described above. Run both models sequentially.
+The second cohort uses the same commands with HOLDOUT_COHORT=wave2, as
+shown in the report. The last command checks and summarizes both archived
+cohorts without running the models again.
 
 ```bash
 node benchmarks/single-frame/holdout/prepare.mjs
 node benchmarks/single-frame/holdout/run.mjs 18904 visionpsy2-490m
 node benchmarks/single-frame/holdout/run.mjs 18902 visionpsy2-850m
 node benchmarks/single-frame/holdout/summarize.mjs
+node benchmarks/single-frame/holdout/summarize.mjs --combined
 ```
-
-Preparation fetches missing files from Wikimedia Commons and verifies source
-and JPEG hashes. Prompts, schema and annotations are checked against the
-frozen hashes before inference. The runner writes full JSON results to
-`data/reports/single-frame-holdout/`.
 
 The runner is independent of Moment Lens, whose existing configuration uses
 VisionPsy-Nano 460M variants. Temporal Studio is a separate video experiment.

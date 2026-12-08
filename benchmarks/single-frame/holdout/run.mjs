@@ -1,22 +1,21 @@
 import fs from 'node:fs/promises'
 import path from 'node:path'
-import { fileURLToPath } from 'node:url'
 import { createHash } from 'node:crypto'
 
-const here = path.dirname(fileURLToPath(import.meta.url))
-const work = fileURLToPath(new URL('../../../data/reports/single-frame-holdout/', import.meta.url))
+import { dataset, request, work } from './paths.mjs'
+
 const [port, alias] = process.argv.slice(2)
 if (!/^\d+$/.test(port || '') || !/^visionpsy2-(490m|850m)$/.test(alias || '')) {
   throw new Error('Usage: node benchmarks/single-frame/holdout/run.mjs PORT MODEL')
 }
 const base = `http://127.0.0.1:${port}`
 const sha = bytes => createHash('sha256').update(bytes).digest('hex')
-const frozen = JSON.parse(await fs.readFile(path.join(here, 'frozen.json'), 'utf8'))
+const frozen = JSON.parse(await fs.readFile(path.join(dataset, 'frozen.json'), 'utf8'))
 for (const [file, hash] of Object.entries(frozen)) {
-  if (sha(await fs.readFile(path.join(here, file))) !== hash) throw new Error(`Frozen input changed: ${file}`)
+  if (sha(await fs.readFile(path.join(dataset, file))) !== hash) throw new Error(`Frozen input changed: ${file}`)
 }
-const manifest = JSON.parse(await fs.readFile(path.join(here, 'manifest.json'), 'utf8'))
-const { prompt, settings, schema } = JSON.parse(await fs.readFile(path.join(here, 'request.json'), 'utf8'))
+const manifest = JSON.parse(await fs.readFile(path.join(dataset, 'manifest.json'), 'utf8'))
+const { prompt, settings, schema } = JSON.parse(await fs.readFile(request, 'utf8'))
 const images = await Promise.all(manifest.map(async ({ id, sha256 }) => {
   const bytes = await fs.readFile(path.join(work, 'frames', id + '.jpg'))
   if (sha(bytes) !== sha256) throw new Error(`Image hash mismatch: ${id}`)

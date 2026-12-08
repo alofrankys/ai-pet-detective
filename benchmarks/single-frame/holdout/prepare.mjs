@@ -1,12 +1,11 @@
 import fs from 'node:fs/promises'
 import path from 'node:path'
-import { fileURLToPath } from 'node:url'
 import { createHash } from 'node:crypto'
 import { execFileSync } from 'node:child_process'
 
-const here = path.dirname(fileURLToPath(import.meta.url))
-const work = fileURLToPath(new URL('../../../data/reports/single-frame-holdout/', import.meta.url))
-const manifest = JSON.parse(await fs.readFile(path.join(here, 'manifest.json'), 'utf8'))
+import { dataset, work } from './paths.mjs'
+
+const manifest = JSON.parse(await fs.readFile(path.join(dataset, 'manifest.json'), 'utf8'))
 const sha = bytes => createHash('sha256').update(bytes).digest('hex')
 const sources = path.join(work, 'sources')
 const frames = path.join(work, 'frames')
