@@ -1,0 +1,43 @@
+{
+  "prompt": "Inspect this single image and count the visibly distinguishable dogs. Use null if you cannot tell. Then report their visible layout: none if zero, single_left/single_center/single_right for one dog (by its center in the full image), side_by_side for two with distinct bodies, overlapping for two with bodies partly hidden by one another, or uncertain if unclear. Reply only with JSON with count and layout. Count dogs, including puppies, and ignore toys. Use only visible evidence.",
+  "settings": {
+    "temperature": 0,
+    "seed": 42,
+    "max_tokens": 96,
+    "cache_prompt": false,
+    "stream": false
+  },
+  "schema": {
+    "type": "object",
+    "properties": {
+      "count": {
+        "anyOf": [
+          {
+            "type": "integer",
+            "minimum": 0
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "layout": {
+        "type": "string",
+        "enum": [
+          "none",
+          "single_left",
+          "single_center",
+          "single_right",
+          "side_by_side",
+          "overlapping",
+          "uncertain"
+        ]
+      }
+    },
+    "required": [
+      "count",
+      "layout"
+    ],
+    "additionalProperties": false
+  }
+}

@@ -1,0 +1,921 @@
+{
+  "annotation_sha256": "c2ad8d0ddb147af35b8731283f48d4aa0d6e0cfdb22be8c34613dcb680486386",
+  "sources": {
+    "poodle": {
+      "file": "data/captures/Two_poodles_playing.480p.webm",
+      "sha256": "8087b4c8476e3bf52f728256bd6668ccf85f162de8b88d55c0a0b05829f3b644"
+    },
+    "puppy": {
+      "file": "data/captures/Puppiesplaying-tokyoarea-jan7-2020.webm",
+      "sha256": "52e89ad747baa1007f335fd863745614dd2072fe70f022307c2d098b00e3b847"
+    }
+  },
+  "frame_sha256": {
+    "poodle-14.392.jpg": "dded64d1d6a8f626881d9630a39676b1a522c79dd7e9b8c29ff74055e763d99a",
+    "poodle-23.833.jpg": "b185e946457ea5507fcbf90fd838bfc31dc57f7dffa4f1ab7b17a4a3448fca68",
+    "poodle-25.991.jpg": "824d507a2af87260030769adb23f301eb66558748275cd8f71dfac07158be535",
+    "poodle-29.833.jpg": "63004b7217f6ff9729dc459adad3654c8de86812558c807a5232a9cc28179876",
+    "poodle-30.833.jpg": "11e6ee86d2ca0b16e84be528e55d162aa132de2bb3cfc6f5b55811b1c0a27ba7",
+    "poodle-4.338.jpg": "9a7f8f31da5275ee13b05b9c69e56412e4a037aa5f4b9ed901b65c0bd595bcb8",
+    "puppy-0.jpg": "44b7158afbf14d2558436de19555a7258e1dc36b6bba5152b786a732ba386b1c",
+    "puppy-15.jpg": "0588ee7b6a6ec0bed80f47593b12ba60a76bc4cf9eb208831b5ab39e82ffa080",
+    "puppy-22.jpg": "ba6abb86f6ce289ef9002e31419f514b85b4939a32443fad98622f4988cd1db3",
+    "puppy-3.jpg": "1230f5661c503c9191c42c483117de54d0f1d2bce3e6a3bcea74a184ff07d166",
+    "puppy-6.jpg": "f51bb64822fc5424d4405ec74f6ea985c8e4b77ad37948784e87354510f35971",
+    "puppy-9.jpg": "651a48e3edf57c96b887069ddbcd6c75a249da5e9cab08ab4b8bc4fa04e71e8f"
+  },
+  "runs": {
+    "visionpsy2-490m": {
+      "runtime": "b11938-19cce6919",
+      "summary": {
+        "calls": 36,
+        "exact_matches": 0,
+        "count_matches": 30,
+        "overlap_errors": 21,
+        "wrong": 36,
+        "uncertain": 0,
+        "median_ms": 239.5,
+        "p95_ms": 258
+      },
+      "results": [
+        {
+          "run": 1,
+          "file": "poodle-14.392.jpg",
+          "elapsed_ms": 317,
+          "raw": "{\"count\": 2, \"layout\": \"single_left\"}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 1,
+          "file": "poodle-23.833.jpg",
+          "elapsed_ms": 240,
+          "raw": "{\"count\": 2, \"layout\": \"single_left\"}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 1,
+          "file": "poodle-25.991.jpg",
+          "elapsed_ms": 240,
+          "raw": "{\"count\": 2, \"layout\": \"single_left\"}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 1,
+          "file": "poodle-29.833.jpg",
+          "elapsed_ms": 228,
+          "raw": "{\"count\": 1, \"layout\": \"single_left\"}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 1,
+          "file": "poodle-30.833.jpg",
+          "elapsed_ms": 213,
+          "raw": "{\"count\": 0, \"layout\": \"single_left\"}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 1,
+          "file": "poodle-4.338.jpg",
+          "elapsed_ms": 228,
+          "raw": "{\"count\": 2, \"layout\": \"single_left\"}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 1,
+          "file": "puppy-0.jpg",
+          "elapsed_ms": 250,
+          "raw": "{\"count\": 1, \"layout\": \"single_left\"}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 1,
+          "file": "puppy-15.jpg",
+          "elapsed_ms": 248,
+          "raw": "{\"count\": 2, \"layout\": \"single_left\"}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 1,
+          "file": "puppy-22.jpg",
+          "elapsed_ms": 240,
+          "raw": "{\"count\": 2, \"layout\": \"single_left\"}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 1,
+          "file": "puppy-3.jpg",
+          "elapsed_ms": 251,
+          "raw": "{\"count\": 2, \"layout\": \"single_left\"}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 1,
+          "file": "puppy-6.jpg",
+          "elapsed_ms": 252,
+          "raw": "{\"count\": 1, \"layout\": \"single_left\"}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 1,
+          "file": "puppy-9.jpg",
+          "elapsed_ms": 238,
+          "raw": "{\"count\": 2, \"layout\": \"single_left\"}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 2,
+          "file": "poodle-14.392.jpg",
+          "elapsed_ms": 239,
+          "raw": "{\"count\": 2, \"layout\": \"single_left\"}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 2,
+          "file": "poodle-23.833.jpg",
+          "elapsed_ms": 238,
+          "raw": "{\"count\": 2, \"layout\": \"single_left\"}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 2,
+          "file": "poodle-25.991.jpg",
+          "elapsed_ms": 237,
+          "raw": "{\"count\": 2, \"layout\": \"single_left\"}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 2,
+          "file": "poodle-29.833.jpg",
+          "elapsed_ms": 221,
+          "raw": "{\"count\": 1, \"layout\": \"single_left\"}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 2,
+          "file": "poodle-30.833.jpg",
+          "elapsed_ms": 218,
+          "raw": "{\"count\": 0, \"layout\": \"single_left\"}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 2,
+          "file": "poodle-4.338.jpg",
+          "elapsed_ms": 231,
+          "raw": "{\"count\": 2, \"layout\": \"single_left\"}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 2,
+          "file": "puppy-0.jpg",
+          "elapsed_ms": 243,
+          "raw": "{\"count\": 1, \"layout\": \"single_left\"}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 2,
+          "file": "puppy-15.jpg",
+          "elapsed_ms": 232,
+          "raw": "{\"count\": 2, \"layout\": \"single_left\"}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 2,
+          "file": "puppy-22.jpg",
+          "elapsed_ms": 241,
+          "raw": "{\"count\": 2, \"layout\": \"single_left\"}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 2,
+          "file": "puppy-3.jpg",
+          "elapsed_ms": 252,
+          "raw": "{\"count\": 2, \"layout\": \"single_left\"}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 2,
+          "file": "puppy-6.jpg",
+          "elapsed_ms": 249,
+          "raw": "{\"count\": 1, \"layout\": \"single_left\"}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 2,
+          "file": "puppy-9.jpg",
+          "elapsed_ms": 249,
+          "raw": "{\"count\": 2, \"layout\": \"single_left\"}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 3,
+          "file": "poodle-14.392.jpg",
+          "elapsed_ms": 239,
+          "raw": "{\"count\": 2, \"layout\": \"single_left\"}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 3,
+          "file": "poodle-23.833.jpg",
+          "elapsed_ms": 236,
+          "raw": "{\"count\": 2, \"layout\": \"single_left\"}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 3,
+          "file": "poodle-25.991.jpg",
+          "elapsed_ms": 238,
+          "raw": "{\"count\": 2, \"layout\": \"single_left\"}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 3,
+          "file": "poodle-29.833.jpg",
+          "elapsed_ms": 224,
+          "raw": "{\"count\": 1, \"layout\": \"single_left\"}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 3,
+          "file": "poodle-30.833.jpg",
+          "elapsed_ms": 222,
+          "raw": "{\"count\": 0, \"layout\": \"single_left\"}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 3,
+          "file": "poodle-4.338.jpg",
+          "elapsed_ms": 234,
+          "raw": "{\"count\": 2, \"layout\": \"single_left\"}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 3,
+          "file": "puppy-0.jpg",
+          "elapsed_ms": 245,
+          "raw": "{\"count\": 1, \"layout\": \"single_left\"}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 3,
+          "file": "puppy-15.jpg",
+          "elapsed_ms": 239,
+          "raw": "{\"count\": 2, \"layout\": \"single_left\"}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 3,
+          "file": "puppy-22.jpg",
+          "elapsed_ms": 244,
+          "raw": "{\"count\": 2, \"layout\": \"single_left\"}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 3,
+          "file": "puppy-3.jpg",
+          "elapsed_ms": 258,
+          "raw": "{\"count\": 2, \"layout\": \"single_left\"}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 3,
+          "file": "puppy-6.jpg",
+          "elapsed_ms": 251,
+          "raw": "{\"count\": 1, \"layout\": \"single_left\"}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 3,
+          "file": "puppy-9.jpg",
+          "elapsed_ms": 242,
+          "raw": "{\"count\": 2, \"layout\": \"single_left\"}",
+          "verdict": "wrong"
+        }
+      ]
+    },
+    "visionpsy2-490m-cpu": {
+      "runtime": "b11938-19cce6919",
+      "summary": {
+        "calls": 36,
+        "exact_matches": 0,
+        "count_matches": 30,
+        "overlap_errors": 21,
+        "wrong": 36,
+        "uncertain": 0,
+        "median_ms": 592.5,
+        "p95_ms": 662
+      },
+      "results": [
+        {
+          "run": 1,
+          "file": "poodle-14.392.jpg",
+          "elapsed_ms": 588,
+          "raw": "{\"count\": 2, \"layout\": \"single_left\"}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 1,
+          "file": "poodle-23.833.jpg",
+          "elapsed_ms": 589,
+          "raw": "{\"count\": 2, \"layout\": \"single_left\"}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 1,
+          "file": "poodle-25.991.jpg",
+          "elapsed_ms": 593,
+          "raw": "{\"count\": 2, \"layout\": \"single_left\"}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 1,
+          "file": "poodle-29.833.jpg",
+          "elapsed_ms": 588,
+          "raw": "{\"count\": 1, \"layout\": \"single_left\"}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 1,
+          "file": "poodle-30.833.jpg",
+          "elapsed_ms": 549,
+          "raw": "{\"count\": 0, \"layout\": \"single_left\"}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 1,
+          "file": "poodle-4.338.jpg",
+          "elapsed_ms": 554,
+          "raw": "{\"count\": 2, \"layout\": \"single_left\"}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 1,
+          "file": "puppy-0.jpg",
+          "elapsed_ms": 619,
+          "raw": "{\"count\": 1, \"layout\": \"single_left\"}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 1,
+          "file": "puppy-15.jpg",
+          "elapsed_ms": 587,
+          "raw": "{\"count\": 2, \"layout\": \"single_left\"}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 1,
+          "file": "puppy-22.jpg",
+          "elapsed_ms": 583,
+          "raw": "{\"count\": 2, \"layout\": \"single_left\"}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 1,
+          "file": "puppy-3.jpg",
+          "elapsed_ms": 731,
+          "raw": "{\"count\": 2, \"layout\": \"single_left\"}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 1,
+          "file": "puppy-6.jpg",
+          "elapsed_ms": 603,
+          "raw": "{\"count\": 1, \"layout\": \"single_left\"}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 1,
+          "file": "puppy-9.jpg",
+          "elapsed_ms": 618,
+          "raw": "{\"count\": 2, \"layout\": \"single_left\"}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 2,
+          "file": "poodle-14.392.jpg",
+          "elapsed_ms": 559,
+          "raw": "{\"count\": 2, \"layout\": \"single_left\"}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 2,
+          "file": "poodle-23.833.jpg",
+          "elapsed_ms": 548,
+          "raw": "{\"count\": 2, \"layout\": \"single_left\"}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 2,
+          "file": "poodle-25.991.jpg",
+          "elapsed_ms": 557,
+          "raw": "{\"count\": 2, \"layout\": \"single_left\"}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 2,
+          "file": "poodle-29.833.jpg",
+          "elapsed_ms": 549,
+          "raw": "{\"count\": 1, \"layout\": \"single_left\"}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 2,
+          "file": "poodle-30.833.jpg",
+          "elapsed_ms": 538,
+          "raw": "{\"count\": 0, \"layout\": \"single_left\"}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 2,
+          "file": "poodle-4.338.jpg",
+          "elapsed_ms": 589,
+          "raw": "{\"count\": 2, \"layout\": \"single_left\"}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 2,
+          "file": "puppy-0.jpg",
+          "elapsed_ms": 599,
+          "raw": "{\"count\": 1, \"layout\": \"single_left\"}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 2,
+          "file": "puppy-15.jpg",
+          "elapsed_ms": 593,
+          "raw": "{\"count\": 2, \"layout\": \"single_left\"}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 2,
+          "file": "puppy-22.jpg",
+          "elapsed_ms": 594,
+          "raw": "{\"count\": 2, \"layout\": \"single_left\"}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 2,
+          "file": "puppy-3.jpg",
+          "elapsed_ms": 592,
+          "raw": "{\"count\": 2, \"layout\": \"single_left\"}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 2,
+          "file": "puppy-6.jpg",
+          "elapsed_ms": 602,
+          "raw": "{\"count\": 1, \"layout\": \"single_left\"}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 2,
+          "file": "puppy-9.jpg",
+          "elapsed_ms": 602,
+          "raw": "{\"count\": 2, \"layout\": \"single_left\"}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 3,
+          "file": "poodle-14.392.jpg",
+          "elapsed_ms": 563,
+          "raw": "{\"count\": 2, \"layout\": \"single_left\"}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 3,
+          "file": "poodle-23.833.jpg",
+          "elapsed_ms": 561,
+          "raw": "{\"count\": 2, \"layout\": \"single_left\"}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 3,
+          "file": "poodle-25.991.jpg",
+          "elapsed_ms": 582,
+          "raw": "{\"count\": 2, \"layout\": \"single_left\"}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 3,
+          "file": "poodle-29.833.jpg",
+          "elapsed_ms": 584,
+          "raw": "{\"count\": 1, \"layout\": \"single_left\"}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 3,
+          "file": "poodle-30.833.jpg",
+          "elapsed_ms": 662,
+          "raw": "{\"count\": 0, \"layout\": \"single_left\"}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 3,
+          "file": "poodle-4.338.jpg",
+          "elapsed_ms": 602,
+          "raw": "{\"count\": 2, \"layout\": \"single_left\"}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 3,
+          "file": "puppy-0.jpg",
+          "elapsed_ms": 608,
+          "raw": "{\"count\": 1, \"layout\": \"single_left\"}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 3,
+          "file": "puppy-15.jpg",
+          "elapsed_ms": 599,
+          "raw": "{\"count\": 2, \"layout\": \"single_left\"}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 3,
+          "file": "puppy-22.jpg",
+          "elapsed_ms": 615,
+          "raw": "{\"count\": 2, \"layout\": \"single_left\"}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 3,
+          "file": "puppy-3.jpg",
+          "elapsed_ms": 600,
+          "raw": "{\"count\": 2, \"layout\": \"single_left\"}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 3,
+          "file": "puppy-6.jpg",
+          "elapsed_ms": 608,
+          "raw": "{\"count\": 1, \"layout\": \"single_left\"}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 3,
+          "file": "puppy-9.jpg",
+          "elapsed_ms": 613,
+          "raw": "{\"count\": 2, \"layout\": \"single_left\"}",
+          "verdict": "wrong"
+        }
+      ]
+    },
+    "visionpsy2-850m": {
+      "runtime": "b11938-19cce6919",
+      "summary": {
+        "calls": 36,
+        "exact_matches": 15,
+        "count_matches": 30,
+        "overlap_errors": 21,
+        "wrong": 21,
+        "uncertain": 0,
+        "median_ms": 878.5,
+        "p95_ms": 1035
+      },
+      "results": [
+        {
+          "run": 1,
+          "file": "poodle-14.392.jpg",
+          "elapsed_ms": 845,
+          "raw": "{\n    \"count\": 2,\n    \"layout\": \"side_by_side\"\n}",
+          "verdict": "correct"
+        },
+        {
+          "run": 1,
+          "file": "poodle-23.833.jpg",
+          "elapsed_ms": 844,
+          "raw": "{\n    \"count\": 2,\n    \"layout\": \"side_by_side\"\n}",
+          "verdict": "correct"
+        },
+        {
+          "run": 1,
+          "file": "poodle-25.991.jpg",
+          "elapsed_ms": 1004,
+          "raw": "{\n    \"count\": 1,\n    \"layout\": \"single_left\"\n}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 1,
+          "file": "poodle-29.833.jpg",
+          "elapsed_ms": 916,
+          "raw": "{\n    \"count\": 1,\n    \"layout\": \"single_center\"\n}",
+          "verdict": "correct"
+        },
+        {
+          "run": 1,
+          "file": "poodle-30.833.jpg",
+          "elapsed_ms": 867,
+          "raw": "{\n    \"count\": 0,\n    \"layout\": \"none\"\n}",
+          "verdict": "correct"
+        },
+        {
+          "run": 1,
+          "file": "poodle-4.338.jpg",
+          "elapsed_ms": 860,
+          "raw": "{\n    \"count\": 2,\n    \"layout\": \"side_by_side\"\n}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 1,
+          "file": "puppy-0.jpg",
+          "elapsed_ms": 1126,
+          "raw": "{\n    \"count\": 2,\n    \"layout\": \"single_center\"\n}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 1,
+          "file": "puppy-15.jpg",
+          "elapsed_ms": 940,
+          "raw": "{\n    \"count\": 2,\n    \"layout\": \"side_by_side\"\n}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 1,
+          "file": "puppy-22.jpg",
+          "elapsed_ms": 939,
+          "raw": "{\n    \"count\": 2,\n    \"layout\": \"side_by_side\"\n}",
+          "verdict": "correct"
+        },
+        {
+          "run": 1,
+          "file": "puppy-3.jpg",
+          "elapsed_ms": 934,
+          "raw": "{\n    \"count\": 2,\n    \"layout\": \"single_center\"\n}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 1,
+          "file": "puppy-6.jpg",
+          "elapsed_ms": 937,
+          "raw": "{\n    \"count\": 1,\n    \"layout\": \"single_center\"\n}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 1,
+          "file": "puppy-9.jpg",
+          "elapsed_ms": 967,
+          "raw": "{\n    \"count\": 2,\n    \"layout\": \"single_left\"\n}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 2,
+          "file": "poodle-14.392.jpg",
+          "elapsed_ms": 944,
+          "raw": "{\n    \"count\": 2,\n    \"layout\": \"side_by_side\"\n}",
+          "verdict": "correct"
+        },
+        {
+          "run": 2,
+          "file": "poodle-23.833.jpg",
+          "elapsed_ms": 891,
+          "raw": "{\n    \"count\": 2,\n    \"layout\": \"side_by_side\"\n}",
+          "verdict": "correct"
+        },
+        {
+          "run": 2,
+          "file": "poodle-25.991.jpg",
+          "elapsed_ms": 828,
+          "raw": "{\n    \"count\": 1,\n    \"layout\": \"single_left\"\n}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 2,
+          "file": "poodle-29.833.jpg",
+          "elapsed_ms": 828,
+          "raw": "{\n    \"count\": 1,\n    \"layout\": \"single_center\"\n}",
+          "verdict": "correct"
+        },
+        {
+          "run": 2,
+          "file": "poodle-30.833.jpg",
+          "elapsed_ms": 819,
+          "raw": "{\n    \"count\": 0,\n    \"layout\": \"none\"\n}",
+          "verdict": "correct"
+        },
+        {
+          "run": 2,
+          "file": "poodle-4.338.jpg",
+          "elapsed_ms": 819,
+          "raw": "{\n    \"count\": 2,\n    \"layout\": \"side_by_side\"\n}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 2,
+          "file": "puppy-0.jpg",
+          "elapsed_ms": 869,
+          "raw": "{\n    \"count\": 2,\n    \"layout\": \"single_center\"\n}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 2,
+          "file": "puppy-15.jpg",
+          "elapsed_ms": 880,
+          "raw": "{\n    \"count\": 2,\n    \"layout\": \"side_by_side\"\n}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 2,
+          "file": "puppy-22.jpg",
+          "elapsed_ms": 882,
+          "raw": "{\n    \"count\": 2,\n    \"layout\": \"side_by_side\"\n}",
+          "verdict": "correct"
+        },
+        {
+          "run": 2,
+          "file": "puppy-3.jpg",
+          "elapsed_ms": 869,
+          "raw": "{\n    \"count\": 2,\n    \"layout\": \"single_center\"\n}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 2,
+          "file": "puppy-6.jpg",
+          "elapsed_ms": 864,
+          "raw": "{\n    \"count\": 1,\n    \"layout\": \"single_center\"\n}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 2,
+          "file": "puppy-9.jpg",
+          "elapsed_ms": 877,
+          "raw": "{\n    \"count\": 2,\n    \"layout\": \"single_left\"\n}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 3,
+          "file": "poodle-14.392.jpg",
+          "elapsed_ms": 806,
+          "raw": "{\n    \"count\": 2,\n    \"layout\": \"side_by_side\"\n}",
+          "verdict": "correct"
+        },
+        {
+          "run": 3,
+          "file": "poodle-23.833.jpg",
+          "elapsed_ms": 809,
+          "raw": "{\n    \"count\": 2,\n    \"layout\": \"side_by_side\"\n}",
+          "verdict": "correct"
+        },
+        {
+          "run": 3,
+          "file": "poodle-25.991.jpg",
+          "elapsed_ms": 800,
+          "raw": "{\n    \"count\": 1,\n    \"layout\": \"single_left\"\n}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 3,
+          "file": "poodle-29.833.jpg",
+          "elapsed_ms": 800,
+          "raw": "{\n    \"count\": 1,\n    \"layout\": \"single_center\"\n}",
+          "verdict": "correct"
+        },
+        {
+          "run": 3,
+          "file": "poodle-30.833.jpg",
+          "elapsed_ms": 795,
+          "raw": "{\n    \"count\": 0,\n    \"layout\": \"none\"\n}",
+          "verdict": "correct"
+        },
+        {
+          "run": 3,
+          "file": "poodle-4.338.jpg",
+          "elapsed_ms": 812,
+          "raw": "{\n    \"count\": 2,\n    \"layout\": \"side_by_side\"\n}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 3,
+          "file": "puppy-0.jpg",
+          "elapsed_ms": 1035,
+          "raw": "{\n    \"count\": 2,\n    \"layout\": \"single_center\"\n}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 3,
+          "file": "puppy-15.jpg",
+          "elapsed_ms": 908,
+          "raw": "{\n    \"count\": 2,\n    \"layout\": \"side_by_side\"\n}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 3,
+          "file": "puppy-22.jpg",
+          "elapsed_ms": 889,
+          "raw": "{\n    \"count\": 2,\n    \"layout\": \"side_by_side\"\n}",
+          "verdict": "correct"
+        },
+        {
+          "run": 3,
+          "file": "puppy-3.jpg",
+          "elapsed_ms": 883,
+          "raw": "{\n    \"count\": 2,\n    \"layout\": \"single_center\"\n}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 3,
+          "file": "puppy-6.jpg",
+          "elapsed_ms": 880,
+          "raw": "{\n    \"count\": 1,\n    \"layout\": \"single_center\"\n}",
+          "verdict": "wrong"
+        },
+        {
+          "run": 3,
+          "file": "puppy-9.jpg",
+          "elapsed_ms": 896,
+          "raw": "{\n    \"count\": 2,\n    \"layout\": \"single_left\"\n}",
+          "verdict": "wrong"
+        }
+      ]
+    },
+    "visionpsy2-850m-demo": {
+      "runtime": "b11938-19cce6919",
+      "summary": {
+        "calls": 5,
+        "exact_matches": 5,
+        "count_matches": 5,
+        "overlap_errors": 0,
+        "wrong": 0,
+        "uncertain": 0,
+        "median_ms": 883,
+        "p95_ms": 922
+      },
+      "results": [
+        {
+          "run": 1,
+          "file": "poodle-14.392.jpg",
+          "elapsed_ms": 856,
+          "raw": "{\n    \"count\": 2,\n    \"layout\": \"side_by_side\"\n}",
+          "verdict": "correct"
+        },
+        {
+          "run": 1,
+          "file": "poodle-23.833.jpg",
+          "elapsed_ms": 897,
+          "raw": "{\n    \"count\": 2,\n    \"layout\": \"side_by_side\"\n}",
+          "verdict": "correct"
+        },
+        {
+          "run": 1,
+          "file": "poodle-29.833.jpg",
+          "elapsed_ms": 922,
+          "raw": "{\n    \"count\": 1,\n    \"layout\": \"single_center\"\n}",
+          "verdict": "correct"
+        },
+        {
+          "run": 1,
+          "file": "poodle-30.833.jpg",
+          "elapsed_ms": 812,
+          "raw": "{\n    \"count\": 0,\n    \"layout\": \"none\"\n}",
+          "verdict": "correct"
+        },
+        {
+          "run": 1,
+          "file": "puppy-22.jpg",
+          "elapsed_ms": 883,
+          "raw": "{\n    \"count\": 2,\n    \"layout\": \"side_by_side\"\n}",
+          "verdict": "correct"
+        }
+      ]
+    }
+  },
+  "schema": {
+    "type": "object",
+    "properties": {
+      "count": {
+        "anyOf": [
+          {
+            "type": "integer",
+            "minimum": 0
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "layout": {
+        "type": "string",
+        "enum": [
+          "none",
+          "single_left",
+          "single_center",
+          "single_right",
+          "side_by_side",
+          "overlapping",
+          "uncertain"
+        ]
+      }
+    },
+    "required": [
+      "count",
+      "layout"
+    ],
+    "additionalProperties": false
+  },
+  "prompt": "Inspect this single image and count the visibly distinguishable dogs. Use null if you cannot tell. Then report their visible layout: none if zero, single_left/single_center/single_right for one dog (by its center in the full image), side_by_side for two with distinct bodies, overlapping for two with bodies partly hidden by one another, or uncertain if unclear. Reply only with JSON with count and layout. Count dogs, including puppies, and ignore toys. Use only visible evidence.",
+  "request_settings": {
+    "temperature": 0,
+    "seed": 42,
+    "max_tokens": 96,
+    "cache_prompt": false,
+    "stream": false
+  }
+}

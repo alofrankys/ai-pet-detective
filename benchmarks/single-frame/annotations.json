@@ -1,0 +1,14 @@
+[
+  {"file":"poodle-14.392.jpg","kind":"clear","count":2,"layout":"side_by_side","visible":"Barboncino grigio a sinistra davanti, cane con collare a destra. Due sagome leggibili, vicine."},
+  {"file":"poodle-23.833.jpg","kind":"clear","count":2,"layout":"side_by_side","visible":"Cane grigio a sinistra e cane scuro a destra, ciascuno con corpo riconoscibile."},
+  {"file":"poodle-25.991.jpg","kind":"overlap","count":2,"layout":"overlapping","visible":"Cane col collare a sinistra e cane grigio a destra. Corpi sovrapposti, zampe parzialmente tagliate."},
+  {"file":"poodle-29.833.jpg","kind":"clear","count":1,"layout":"single_center","visible":"Un barboncino grigio al centro dell'inquadratura, nessun altro cane chiaramente visibile."},
+  {"file":"poodle-30.833.jpg","kind":"negative","count":0,"layout":"none","visible":"Prato e pietre, nessun cane visibile."},
+  {"file":"poodle-4.338.jpg","kind":"overlap","count":2,"layout":"overlapping","visible":"Cane scuro a sinistra e grigio a destra; teste e parte dei tronchi sovrapposte."},
+  {"file":"puppy-0.jpg","kind":"overlap","count":2,"layout":"overlapping","visible":"Cane marrone davanti in basso a sinistra e cane chiaro dietro nella cuccia."},
+  {"file":"puppy-15.jpg","kind":"overlap","count":2,"layout":"overlapping","visible":"Cane marrone davanti, cane chiaro dietro parzialmente coperto sul lato sinistro della cuccia."},
+  {"file":"puppy-22.jpg","kind":"clear","count":2,"layout":"side_by_side","visible":"Nella cuccia il cane marrone è a sinistra e quello chiaro a destra. Due sagome leggibili."},
+  {"file":"puppy-3.jpg","kind":"overlap","count":2,"layout":"overlapping","visible":"Cane marrone in primo piano e cane chiaro dietro in cuccia; parte del corpo del secondo è coperta."},
+  {"file":"puppy-6.jpg","kind":"overlap","count":2,"layout":"overlapping","visible":"Cane marrone a sinistra in basso, cane chiaro dietro e più a destra nella cuccia."},
+  {"file":"puppy-9.jpg","kind":"overlap","count":2,"layout":"overlapping","visible":"Cane marrone davanti a sinistra, muso e corpo del cane chiaro dietro nella cuccia."}
+]

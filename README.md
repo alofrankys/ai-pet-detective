@@ -5,6 +5,105 @@ dog detections, stable tracks, temporal events and a compact one-hour report.
 QVAC is used only for periodic semantic interpretation of meaningful frames;
 the high-frequency measurements remain deterministic and local.
 
+## Single-frame VisionPsy2 benchmark
+
+The benchmark sends one JPEG at a time to a local llama.cpp server and checks
+the visible dog count and layout against manual annotations.
+
+### Development set and selected demo
+
+| Model | Count and layout correct | Count correct |
+| --- | ---: | ---: |
+| VisionPsy2 490M | 0/12 | 10/12 |
+| VisionPsy2 850M | 5/12 | 10/12 |
+
+The same 12 JPEGs were tested three times per configuration. VisionPsy2 850M
+missed all seven overlap cases. A separate run on the five selected examples
+returned 5/5. The selected examples were drawn from the 12-frame set.
+
+### Reproduce locally
+
+1. Use Node.js 22, FFmpeg 8.1.2 and [llama.cpp b11938, commit
+   `19cce6919`](https://github.com/ggml-org/llama.cpp/releases/tag/b11938).
+   Put `ffmpeg` and `llama-server` on your PATH, or set `FFMPEG` and
+   `LLAMA_SERVER` to their executables. Place the GGUF weights and matching
+   projectors listed in the [benchmark details](docs/SINGLE_FRAME_DEMO_REPORT.md#models-and-runtime)
+   in `models/`.
+2. From the project root, fetch the two Wikimedia source files or place
+   matching copies at the paths below. The extractor checks the video and
+   JPEG checksums.
+
+   ```bash
+   mkdir -p data/captures
+   curl --fail --location \
+     'https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7d/Two_poodles_playing.ogv/Two_poodles_playing.ogv.480p.vp9.webm' \
+     --output data/captures/Two_poodles_playing.480p.webm
+   curl --fail --location \
+     'https://upload.wikimedia.org/wikipedia/commons/5/5a/Puppiesplaying-tokyoarea-jan7-2020.webm' \
+     --output data/captures/Puppiesplaying-tokyoarea-jan7-2020.webm
+   node benchmarks/single-frame/extract.mjs
+   ```
+
+3. Start each model in a separate terminal, from the project root.
+
+   ```bash
+   # Terminal 1
+   bash benchmarks/single-frame/serve.sh 490M
+   # Terminal 2
+   bash benchmarks/single-frame/serve.sh 850M
+   ```
+
+4. Once both servers respond, run the full CPU comparison and the selected
+   examples.
+
+   ```bash
+   node benchmarks/single-frame/run.mjs 18904 visionpsy2-490m cpu
+   node benchmarks/single-frame/run.mjs 18902 visionpsy2-850m
+   node benchmarks/single-frame/run.mjs 18902 visionpsy2-850m demo
+   ```
+
+The runner writes JSON results under `data/reports/single-frame-benchmark/`.
+The [benchmark details](docs/SINGLE_FRAME_DEMO_REPORT.md) include frame
+provenance and licenses, timestamps, expected and actual answers, the JSON
+schema and the archived benchmark outputs.
+
+### Held-out benchmark (48 photographs)
+
+The [held-out report](docs/SINGLE_FRAME_HOLDOUT_REPORT.md) compares both models
+on 48 new public photographs. Each group has 12 images showing zero dogs,
+one dog, two separated dogs or two overlapping dogs. The development JPEGs and the
+five selected examples are separate. The [manifest](benchmarks/single-frame/holdout/manifest.json)
+records source links, licenses, checksums and the manually annotated answers.
+
+| Model | Count correct | Count and layout correct | False positives on negatives | Median latency |
+| --- | ---: | ---: | ---: | ---: |
+| VisionPsy2 490M | 43/48 | 2/47 | 4/12 | 691 ms |
+| VisionPsy2 850M | 45/48 | 36/47 | 2/12 | 1,051.5 ms |
+
+One image has no unambiguous layout annotation. VisionPsy2 850M got 12/12
+separated pairs and 7/12 overlapping pairs correct on both fields. Both models
+counted correctly in 35/36 photos that contained dogs; the count-only gain on
+this set came from two fewer false positives on the 12 no-dog controls.
+
+Use the same Node.js, FFmpeg and CPU model servers described above. From the
+project root, run the two models sequentially for comparable latency.
+
+```bash
+node benchmarks/single-frame/holdout/prepare.mjs
+node benchmarks/single-frame/holdout/run.mjs 18904 visionpsy2-490m
+node benchmarks/single-frame/holdout/run.mjs 18902 visionpsy2-850m
+node benchmarks/single-frame/holdout/summarize.mjs
+```
+
+Preparation fetches missing files from Wikimedia Commons and verifies source
+and JPEG hashes. Prompts, schema and annotations are checked against the
+frozen hashes before inference. The runner writes full JSON results to
+`data/reports/single-frame-holdout/`.
+
+The runner is independent of Moment Lens, whose existing configuration uses
+VisionPsy-Nano 460M variants. Temporal Studio is a separate video experiment.
+Video tracking and persistent identity have not been validated.
+
 ## What is included
 
 - YOLO-backed dog detector (optional) and deterministic JSON replay detector
